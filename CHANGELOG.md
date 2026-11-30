@@ -8,11 +8,12 @@ adheres to [Semantic Versioning](https://semver.org/).
 - The development lockfile updates the MCP SDK's transitive `hono` dependency
   from 4.13.13 to 4.13.18 and `@hono/node-server` from 2.1.5 to 2.1.8 for
   dependency fixes within the existing declared ranges.
-- The development lockfile moves Vitest from 5.0.5 to 5.1.1, with matching
+- The development lockfile moves Vitest from 5.0.5 to 5.1.2, with matching
   `@vitest/mocker` and `@vitest/spy` versions. The declared Vitest range is
   now `^5.1.1`. Development-only transitive updates move
-  `@types/estree` from 1.0.9 to 1.0.10, `magic-string` from 1.4.3 to 1.4.5,
-  and `tinybench` from 6.2.2 to 6.2.3.
+  `@jridgewell/resolve-uri` from 3.1.2 to 3.1.3, `@types/estree` from 1.0.9 to
+  1.0.11, `magic-string` from 1.4.3 to 1.4.5, and `tinybench` from 6.2.2 to
+  6.2.3.
 - The development lockfile moves `@types/node` from 26.6.6 to 26.6.11 within the
   declared `^26.1.1` range.
 - The development lockfile moves `@types/react` from 19.3.0 to 19.3.3 within the
@@ -20,7 +21,7 @@ adheres to [Semantic Versioning](https://semver.org/).
 - The development lockfile re-resolves Vite's `rolldown` bundler from 1.1.5 to
   1.1.8 (within Vite's `~1.1.5` range), with its `@rolldown/binding-*` packages
   and `@rolldown/pluginutils` from 1.0.1 to 1.1.1, plus `postcss` from 8.5.32 to
-  8.5.33, `source-map-js` from 1.2.2 to 1.2.4, and `@tybys/wasm-util` from
+  8.5.34, `source-map-js` from 1.2.2 to 1.3.0, and `@tybys/wasm-util` from
   0.10.4 to 0.10.5. `@rolldown/binding-wasm32-wasi` 1.1.8 pins
   `@napi-rs/wasm-runtime` to exactly 1.1.6 (1.1.5 allowed `^1.1.6`), so that
   optional wasm32-only dependency resolves to 1.1.6 (1.2.6 in 0.13.1).
