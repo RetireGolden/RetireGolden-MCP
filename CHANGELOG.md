@@ -15,6 +15,8 @@ adheres to [Semantic Versioning](https://semver.org/).
   and `tinybench` from 6.2.2 to 6.2.3.
 - The development lockfile moves `@types/node` from 26.6.6 to 26.6.11 within the
   declared `^26.1.1` range.
+- The development lockfile moves `@types/react` from 19.3.0 to 19.3.3 within the
+  declared `^19.3.0` range, with its `csstype` dependency from 3.2.3 to 3.2.4.
 - The development lockfile re-resolves Vite's `rolldown` bundler from 1.1.5 to
   1.1.8 (within Vite's `~1.1.5` range), with its `@rolldown/binding-*` packages
   and `@rolldown/pluginutils` from 1.0.1 to 1.1.1, plus `postcss` from 8.5.32 to
