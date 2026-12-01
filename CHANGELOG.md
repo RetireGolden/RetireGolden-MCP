@@ -5,6 +5,10 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Override the MCP client and SDK development dependencies’ transitive
+  `cross-spawn` from 7.0.6 to 7.1.2 for GHSA-ghv9-86vm-4v8m, a Windows
+  security fix. The published runtime package is unchanged.
+
 - Override the development dependency `react-router` from 8.3.1 to 8.5.3,
   addressing three security advisories, and update the CI and publish workflow
   `pnpm/action-setup` pins from 6.1.0 to 6.1.1.
