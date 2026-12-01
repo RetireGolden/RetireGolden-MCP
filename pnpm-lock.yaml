@@ -6,7 +6,7 @@ settings:
 
 overrides:
   fast-uri: ^3.1.6
-  react-router: 8.5.3
+  react-router: ^8.5.3
 
 importers:
 
@@ -130,7 +130,7 @@ packages:
       pdfjs-dist: ^6.2.108
       react: ^19.2.8
       react-dom: ^19.2.8
-      react-router: 8.5.3
+      react-router: ^8.5.3
     peerDependenciesMeta:
       pdfjs-dist:
         optional: true
