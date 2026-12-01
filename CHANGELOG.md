@@ -5,6 +5,9 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Override the development lockfile’s transitive `cross-spawn` to 7.1.2
+  for a Windows security fix; the published runtime package is unchanged.
+
 - Override the development dependency `react-router` from 8.3.1 to 8.5.3,
   addressing three security advisories, and update the CI and publish workflow
   `pnpm/action-setup` pins from 6.1.0 to 6.1.1.
