@@ -62,7 +62,8 @@
   },
   "pnpm": {
     "overrides": {
-      "fast-uri": "^3.1.6"
+      "fast-uri": "^3.1.6",
+      "react-router": "^8.5.3"
     }
   },
   "devDependencies": {

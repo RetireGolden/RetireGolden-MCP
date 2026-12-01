@@ -5,6 +5,10 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Override the development dependency `react-router` from 8.3.1 to 8.5.3,
+  addressing three security advisories, and update the CI and publish workflow
+  `pnpm/action-setup` pins from 6.1.0 to 6.1.1.
+
 - The development lockfile updates the MCP SDK's transitive `hono` dependency
   from 4.13.13 to 4.13.18 and `@hono/node-server` from 2.1.5 to 2.1.8 for
   dependency fixes within the existing declared ranges.
