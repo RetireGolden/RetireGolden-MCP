@@ -5,6 +5,18 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Move the locked MCP server and exact-pinned development client from 2.4.0
+  to 2.5.0 together, sharing `@modelcontextprotocol/core` 2.5.0. Both bring
+  `@opentelemetry/api` 1.9.1. The development client and v1 SDK observer
+  both update `jose` from 6.2.13 to 6.3.1 and `pkce-challenge` from 5.0.1
+  to 5.0.2. The Vitest lockfile peer
+  suffix now includes the OpenTelemetry API. The committed protocol baseline
+  replays unchanged and the dual-era suite passes.
+- Move the locked development `@types/node` from 26.6.11 to 26.6.12 within
+  its existing range. Incidental development lockfile updates move
+  `@rolldown/pluginutils` from 1.1.1 to 1.1.2 (within rolldown 1.1.8's
+  `^1.0.0` range) and `postcss` from 8.5.34 to 8.5.35.
+
 - Override the MCP client and SDK development dependencies’ transitive
   `cross-spawn` from 7.0.6 to 7.1.2 for GHSA-ghv9-86vm-4v8m, a Windows
   security fix. The published runtime package is unchanged.
