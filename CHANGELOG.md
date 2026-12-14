@@ -7,8 +7,9 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 - Move the locked MCP server and exact-pinned development client from 2.4.0
   to 2.5.0 together, sharing `@modelcontextprotocol/core` 2.5.0. Both bring
-  `@opentelemetry/api` 1.9.1; the client also updates `jose` from 6.2.13 to
-  6.3.1 and `pkce-challenge` from 5.0.1 to 5.0.2. The Vitest lockfile peer
+  `@opentelemetry/api` 1.9.1. The development client and v1 SDK observer
+  both update `jose` from 6.2.13 to 6.3.1 and `pkce-challenge` from 5.0.1
+  to 5.0.2. The Vitest lockfile peer
   suffix now includes the OpenTelemetry API. The committed protocol baseline
   replays unchanged and the dual-era suite passes.
 - Move the locked development `@types/node` from 26.6.11 to 26.6.12 within
