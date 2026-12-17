@@ -5,6 +5,11 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Move the locked development `vite` (an automatically installed peer of Vitest
+  and an optional peer of `@vitest/mocker`) from 8.1.6 to 8.1.7, a patch
+  update within its existing range.
+  No other lockfile entries changed; `package.json` is untouched.
+
 - Move the locked MCP server and exact-pinned development client from 2.4.0
   to 2.5.0 together, sharing `@modelcontextprotocol/core` 2.5.0. Both bring
   `@opentelemetry/api` 1.9.1. The development client and v1 SDK observer
