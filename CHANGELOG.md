@@ -5,8 +5,9 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
-- Move the locked development `vite` (an automatically installed optional peer
-  of Vitest) from 8.1.6 to 8.1.7, a patch update within its existing range.
+- Move the locked development `vite` (an automatically installed peer of Vitest
+  and an optional peer of `@vitest/mocker`) from 8.1.6 to 8.1.7, a patch
+  update within its existing range.
   No other lockfile entries changed; `package.json` is untouched.
 
 - Move the locked MCP server and exact-pinned development client from 2.4.0
