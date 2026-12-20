@@ -34,13 +34,13 @@ importers:
         version: 1.32.2(zod@4.6.7)
       '@retiregolden/planner-ui':
         specifier: 0.13.0
-        version: 0.13.0(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react-router@8.5.3(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)(redux@5.0.1)
+        version: 0.13.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react-router@8.5.3(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)(redux@5.0.1)
       '@types/node':
         specifier: ^26.1.1
         version: 26.6.12
       '@types/react':
         specifier: ^19.3.0
-        version: 19.3.3
+        version: 19.3.4
       typescript:
         specifier: ~7.0.2
         version: 7.0.2
@@ -286,8 +286,8 @@ packages:
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/use-sync-external-store@0.0.6':
     resolution: {integrity: sha512-zFDAD+tlpf2r4asuHEj0XH6pY6i0g5NeAHPn+15wk3BV6JA69eERFXC1gyGThDkVa1zCyKr5jox1+2LbV/AMLg==}
@@ -1272,7 +1272,7 @@ snapshots:
 
   '@oxc-project/types@0.139.0': {}
 
-  '@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@19.3.3)(react@19.2.8)(redux@5.0.1))(react@19.2.8)':
+  '@reduxjs/toolkit@2.12.0(react-redux@9.3.0(@types/react@19.3.4)(react@19.2.8)(redux@5.0.1))(react@19.2.8)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@standard-schema/utils': 0.3.0
@@ -1282,7 +1282,7 @@ snapshots:
       reselect: 5.2.0
     optionalDependencies:
       react: 19.2.8
-      react-redux: 9.3.0(@types/react@19.3.3)(react@19.2.8)(redux@5.0.1)
+      react-redux: 9.3.0(@types/react@19.3.4)(react@19.2.8)(redux@5.0.1)
 
   '@remix-run/route-pattern@0.22.1': {}
 
@@ -1291,15 +1291,15 @@ snapshots:
       highs: 1.15.4
       zod: 4.6.7
 
-  '@retiregolden/planner-ui@0.13.0(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react-router@8.5.3(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)(redux@5.0.1)':
+  '@retiregolden/planner-ui@0.13.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react-router@8.5.3(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)(redux@5.0.1)':
     dependencies:
       '@retiregolden/engine': 0.6.0
       highs: 1.15.4
       idb: 8.0.4
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
-      react-router: 8.5.3(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      recharts: 3.10.1(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react@19.2.8)(redux@5.0.1)
+      react-router: 8.5.3(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      recharts: 3.10.1(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react@19.2.8)(redux@5.0.1)
     transitivePeerDependencies:
       - '@types/react'
       - react-is
@@ -1402,7 +1402,7 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.4
 
@@ -1904,29 +1904,29 @@ snapshots:
 
   react-is@19.2.8: {}
 
-  react-redux@9.3.0(@types/react@19.3.3)(react@19.2.8)(redux@5.0.1):
+  react-redux@9.3.0(@types/react@19.3.4)(react@19.2.8)(redux@5.0.1):
     dependencies:
       '@types/use-sync-external-store': 0.0.6
       react: 19.2.8
       use-sync-external-store: 1.6.0(react@19.2.8)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       redux: 5.0.1
 
-  react-router@8.5.3(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+  react-router@8.5.3(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
       '@remix-run/route-pattern': 0.22.1
       cookie-es: 3.1.1
       react: 19.2.8
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       react-dom: 19.2.8(react@19.2.8)
 
   react@19.2.8: {}
 
-  recharts@3.10.1(@types/react@19.3.3)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react@19.2.8)(redux@5.0.1):
+  recharts@3.10.1(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react-is@19.2.8)(react@19.2.8)(redux@5.0.1):
     dependencies:
-      '@reduxjs/toolkit': 2.12.0(react-redux@9.3.0(@types/react@19.3.3)(react@19.2.8)(redux@5.0.1))(react@19.2.8)
+      '@reduxjs/toolkit': 2.12.0(react-redux@9.3.0(@types/react@19.3.4)(react@19.2.8)(redux@5.0.1))(react@19.2.8)
       clsx: 2.1.1
       decimal.js-light: 2.5.1
       es-toolkit: 1.52.0
@@ -1935,7 +1935,7 @@ snapshots:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
       react-is: 19.2.8
-      react-redux: 9.3.0(@types/react@19.3.3)(react@19.2.8)(redux@5.0.1)
+      react-redux: 9.3.0(@types/react@19.3.4)(react@19.2.8)(redux@5.0.1)
       reselect: 5.2.0
       tiny-invariant: 1.3.3
       use-sync-external-store: 1.6.0(react@19.2.8)
