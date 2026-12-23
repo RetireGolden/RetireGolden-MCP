@@ -5,7 +5,7 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
-- Move the locked development transitive `es-toolkit` (via `recharts` and
+- Move the locked development transitive `es-toolkit` (via `recharts`, from
   `@retiregolden/planner-ui`) from 1.52.0 to 1.54.0 and `hono` (via
   `@hono/node-server` and the v1 MCP SDK) from 4.13.18 to 4.13.28, addressing
   Dependabot alerts #60 and #61. Both are within their existing ranges; the
