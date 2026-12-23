@@ -5,6 +5,12 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Move the locked development transitive `es-toolkit` (via `recharts` and
+  `@retiregolden/planner-ui`) from 1.52.0 to 1.54.0 and `hono` (via
+  `@hono/node-server` and the v1 MCP SDK) from 4.13.18 to 4.13.28, addressing
+  Dependabot alerts #60 and #61. Both are within their existing ranges; the
+  published runtime package and `package.json` are unchanged.
+
 - Move the locked development `vite` (an automatically installed peer of Vitest
   and an optional peer of `@vitest/mocker`) from 8.1.6 to 8.1.7, a patch
   update within its existing range.
