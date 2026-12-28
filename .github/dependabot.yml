@@ -11,6 +11,7 @@ updates:
       # run_optimizer's output and the protocol baseline.
       - dependency-name: highs
       # The v1 baseline observer is frozen; maintainer-approved re-pins require a baseline recapture.
+      # Dependabot alerts still fire for this SDK; any alert is remediated manually.
       - dependency-name: "@modelcontextprotocol/sdk"
   - package-ecosystem: github-actions
     directory: /
