@@ -5,6 +5,11 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- Update the locked MCP server and development client from 2.5.0 to 2.6.0,
+  sharing core 2.6.0, and TypeScript from 7.0.2 to 7.1.2. The frozen v1
+  observer remains at 1.32.2 and the committed protocol baseline replays
+  unchanged. The server’s schema normalization was re-checked for 2.6.0.
+
 - Move the locked development transitive `es-toolkit` (via `recharts`, from
   `@retiregolden/planner-ui`) from 1.52.0 to 1.54.0 and `hono` (via
   `@hono/node-server` and the v1 MCP SDK) from 4.13.18 to 4.13.28, addressing
