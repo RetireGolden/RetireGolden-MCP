@@ -10,6 +10,8 @@ updates:
       # (CONTRIBUTING.md), never on its own: a solver bump changes
       # run_optimizer's output and the protocol baseline.
       - dependency-name: highs
+      # The v1 baseline observer is frozen; maintainer-approved re-pins require a baseline recapture.
+      - dependency-name: "@modelcontextprotocol/sdk"
   - package-ecosystem: github-actions
     directory: /
     schedule:
