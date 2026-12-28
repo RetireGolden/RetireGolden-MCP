@@ -40,7 +40,8 @@ async function fakeRoot(): Promise<string> {
     writeFile(`${root}/package.json`, JSON.stringify({ name: 'fake', version: '1.0.0' })),
     writeFile(`${root}/tsconfig.json`, '{ "compilerOptions": { "strict": true } }'),
     writeFile(`${root}/tsconfig.build.json`, '{ "extends": "./tsconfig.json" }'),
-    writeFile(`${root}/node_modules/typescript/package.json`, JSON.stringify({ version: '7.0.2' })),
+    // Synthetic versions exercise the stamp independently of the installed compiler.
+    writeFile(`${root}/node_modules/typescript/package.json`, JSON.stringify({ version: '1.0.0' })),
     writeFile(`${root}/src/thing.ts`, 'export const thing = 1\n'),
     writeFile(`${root}/dist/thing.js`, 'export const thing = 1;\n'),
   ])
@@ -103,7 +104,7 @@ describe('build freshness stamp', () => {
     await stampCurrentState(root)
     await writeFile(
       `${root}/node_modules/typescript/package.json`,
-      JSON.stringify({ version: '7.1.0' }),
+      JSON.stringify({ version: '1.1.0' }),
     )
     expect(await buildIsCurrent(root)).toBe(false)
   })
